@@ -6,7 +6,7 @@ Personal Portfolio Webpage 展示我目前的的作品
 2.協助員工、主管、人資的勞動法規查詢<br/>
 --> 小鵲勞動法規AI問答：[https://tw-labor-law-rag.vercel.app/]<br/>
 3.補助,標案音樂追蹤<br/>
---> 補助音樂追蹤：[https://liam9930.github.io/moc-project-study/]<br/>
+--> 補助音樂追蹤：[https://liam9930.github.io/moc-project-study/web/]<br/>
 
 
 
